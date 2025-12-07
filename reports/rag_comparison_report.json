@@ -1,0 +1,334 @@
+{
+  "metadata": {
+    "generated": "2025-12-07T03:26:05.214002",
+    "version": "2.3",
+    "total_queries": 8
+  },
+  "summary": {
+    "avg_improvement_pct": 61.4,
+    "total_simple_dwsim": 15,
+    "total_rag_dwsim": 40,
+    "dwsim_improvement": 25
+  },
+  "comparisons": [
+    {
+      "query": "agua propiedades termodinámicas DWSIM",
+      "simple": {
+        "results": 0,
+        "time_ms": 35.49,
+        "avg_score": 0.0,
+        "dwsim_count": 0,
+        "top": []
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 63.01,
+        "avg_score": 16.39,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Water (H2O)",
+            "score": 28.3,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Carbon Dioxide (CO2)",
+            "score": 14.2,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": 100,
+      "dwsim_improvement": 5
+    },
+    {
+      "query": "etanol viscosidad densidad simulación",
+      "simple": {
+        "results": 0,
+        "time_ms": 15.65,
+        "avg_score": 0.0,
+        "dwsim_count": 0,
+        "top": []
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 46.85,
+        "avg_score": 15.39,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 19.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Methanol (CH4O)",
+            "score": 17.9,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": 100,
+      "dwsim_improvement": 5
+    },
+    {
+      "query": "metano punto crítico Peng-Robinson",
+      "simple": {
+        "results": 0,
+        "time_ms": 31.26,
+        "avg_score": 0.0,
+        "dwsim_count": 0,
+        "top": []
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 62.5,
+        "avg_score": 14.46,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Methanol (CH4O)",
+            "score": 17.6,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": 100,
+      "dwsim_improvement": 5
+    },
+    {
+      "query": "benceno conductividad térmica transporte",
+      "simple": {
+        "results": 0,
+        "time_ms": 15.63,
+        "avg_score": 0.0,
+        "dwsim_count": 0,
+        "top": []
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 67.59,
+        "avg_score": 14.79,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Benzene (C6H6)",
+            "score": 15.8,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": 100,
+      "dwsim_improvement": 5
+    },
+    {
+      "query": "CO2 presión vapor equilibrio",
+      "simple": {
+        "results": 5,
+        "time_ms": 31.25,
+        "avg_score": 15.0,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Carbon Dioxide (CO2)",
+            "score": 15.0
+          },
+          {
+            "title": "Geco2O4 (Co2GeO4)",
+            "score": 15.0
+          },
+          {
+            "title": "Co2Fege (Co2FeGe)",
+            "score": 15.0
+          }
+        ]
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 61.28,
+        "avg_score": 15.73,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Carbon Dioxide (CO2)",
+            "score": 24.2,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": 4.9,
+      "dwsim_improvement": 0
+    },
+    {
+      "query": "propanol capacidad calorífica Cp",
+      "simple": {
+        "results": 5,
+        "time_ms": 15.64,
+        "avg_score": 15.0,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "2-Methyl-1-Propanol (C4H10O)",
+            "score": 15.0
+          },
+          {
+            "title": "1-Methoxy-2-Propanol (C4H10O2)",
+            "score": 15.0
+          },
+          {
+            "title": "1-Propoxy-2-Propanol (C6H14O2)",
+            "score": 15.0
+          }
+        ]
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 46.86,
+        "avg_score": 14.18,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Carbon Dioxide (CO2)",
+            "score": 14.2,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": -5.5,
+      "dwsim_improvement": 0
+    },
+    {
+      "query": "tolueno densidad mezcla",
+      "simple": {
+        "results": 0,
+        "time_ms": 15.63,
+        "avg_score": 0.0,
+        "dwsim_count": 0,
+        "top": []
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 46.88,
+        "avg_score": 13.73,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Carbon Dioxide (CO2)",
+            "score": 14.2,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": 100,
+      "dwsim_improvement": 5
+    },
+    {
+      "query": "acetona NRTL coeficiente actividad",
+      "simple": {
+        "results": 5,
+        "time_ms": 42.69,
+        "avg_score": 15.0,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Ruthenium (Iii) Acetylacetonate (C15H21O6Ru)",
+            "score": 15.0
+          },
+          {
+            "title": "Cobalt Tris(Acetylacetonate) (C15H21CoO6)",
+            "score": 15.0
+          },
+          {
+            "title": "Platinum Acetylacetonate (C10H14O4Pt)",
+            "score": 15.0
+          }
+        ]
+      },
+      "rag": {
+        "results": 5,
+        "time_ms": 31.26,
+        "avg_score": 13.73,
+        "dwsim_count": 5,
+        "top": [
+          {
+            "title": "Water (H2O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Ethanol (C2H6O)",
+            "score": 15.0,
+            "mode": "hybrid"
+          },
+          {
+            "title": "Carbon Dioxide (CO2)",
+            "score": 14.2,
+            "mode": "hybrid"
+          }
+        ]
+      },
+      "improvement_pct": -8.5,
+      "dwsim_improvement": 0
+    }
+  ]
+}

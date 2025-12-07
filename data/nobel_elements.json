@@ -1,0 +1,322 @@
+[
+    {
+        "laureate": "Marie Curie",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "polonium",
+        "atomic_number": 84,
+        "year": "1903",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q7186"
+    },
+    {
+        "laureate": "Pierre Curie",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "polonium",
+        "atomic_number": 84,
+        "year": "1903",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q37463"
+    },
+    {
+        "laureate": "Marie Curie",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "radium",
+        "atomic_number": 88,
+        "year": "1903",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q7186"
+    },
+    {
+        "laureate": "Pierre Curie",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "radium",
+        "atomic_number": 88,
+        "year": "1903",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q37463"
+    },
+    {
+        "laureate": "John Strutt, 3rd Baron Rayleigh",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "argon",
+        "atomic_number": 18,
+        "year": "1904",
+        "roles": [
+            "Discoverer",
+            "Notable Work"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q83297"
+    },
+    {
+        "laureate": "William Ramsay",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "helium",
+        "atomic_number": 2,
+        "year": "1904",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q950726"
+    },
+    {
+        "laureate": "William Ramsay",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "neon",
+        "atomic_number": 10,
+        "year": "1904",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q950726"
+    },
+    {
+        "laureate": "William Ramsay",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "argon",
+        "atomic_number": 18,
+        "year": "1904",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q950726"
+    },
+    {
+        "laureate": "William Ramsay",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "krypton",
+        "atomic_number": 36,
+        "year": "1904",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q950726"
+    },
+    {
+        "laureate": "William Ramsay",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "xenon",
+        "atomic_number": 54,
+        "year": "1904",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q950726"
+    },
+    {
+        "laureate": "Henri Moissan",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "fluorine",
+        "atomic_number": 9,
+        "year": "1906",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q102804"
+    },
+    {
+        "laureate": "Ernest Rutherford",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "radon",
+        "atomic_number": 86,
+        "year": "1908",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q9123"
+    },
+    {
+        "laureate": "Marie Curie",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "polonium",
+        "atomic_number": 84,
+        "year": "1911",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q7186"
+    },
+    {
+        "laureate": "Marie Curie",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "radium",
+        "atomic_number": 88,
+        "year": "1911",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q7186"
+    },
+    {
+        "laureate": "George de Hevesy",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "hafnium",
+        "atomic_number": 72,
+        "year": "1943",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q76951"
+    },
+    {
+        "laureate": "Otto Hahn",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "protactinium",
+        "atomic_number": 91,
+        "year": "1944",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q57065"
+    },
+    {
+        "laureate": "Edwin McMillan",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "plutonium",
+        "atomic_number": 94,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q19009"
+    },
+    {
+        "laureate": "Edwin McMillan",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "neptunium",
+        "atomic_number": 93,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q19009"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "plutonium",
+        "atomic_number": 94,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "americium",
+        "atomic_number": 95,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "curium",
+        "atomic_number": 96,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "berkelium",
+        "atomic_number": 97,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "californium",
+        "atomic_number": 98,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "einsteinium",
+        "atomic_number": 99,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "fermium",
+        "atomic_number": 100,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "mendelevium",
+        "atomic_number": 101,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Glenn T. Seaborg",
+        "nobel_prize": "Nobel Prize in Chemistry",
+        "element": "nobelium",
+        "atomic_number": 102,
+        "year": "1951",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q48973"
+    },
+    {
+        "laureate": "Emilio G. Segrè",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "astatine",
+        "atomic_number": 85,
+        "year": "1959",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q173028"
+    },
+    {
+        "laureate": "Emilio G. Segrè",
+        "nobel_prize": "Nobel Prize in Physics",
+        "element": "technetium",
+        "atomic_number": 43,
+        "year": "1959",
+        "roles": [
+            "Discoverer"
+        ],
+        "wikidata_url": "http://www.wikidata.org/entity/Q173028"
+    }
+]

@@ -1,0 +1,54 @@
+# .gitignore para RAG DWSIM
+
+# Entorno Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.egg
+
+# Archivos grandes de datos (descargar con scripts)
+materials_project/materials_database.json
+oqmd/oqmd_database.json
+ThermoML.v2020-09-30/
+
+# Índices binarios (regenerar con rag_setup.py)
+rag_indexes/chroma_db/
+rag_indexes/vector_index/
+.rag_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
+.env.local

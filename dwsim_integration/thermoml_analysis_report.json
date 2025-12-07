@@ -1,0 +1,482 @@
+{
+  "metadata": {
+    "source": "ThermoML v2020-09-30 (NIST-TRC)",
+    "analyzed_at": "2025-12-06T21:12:54.903970",
+    "description": "Base de datos termofísica experimental del NIST - Análisis completo",
+    "version": "2.0 - Expansión DWSIM"
+  },
+  "summary": {
+    "total_files": 11923,
+    "total_compounds": 8539,
+    "total_property_types": 97,
+    "total_data_points": 2690357,
+    "dwsim_mappable_points": 123240,
+    "temperature_range": {
+      "min": 50.001,
+      "max": 1999.99
+    }
+  },
+  "publishers": {
+    "Springer": {
+      "files": 197,
+      "compounds": 323,
+      "properties": 42,
+      "data_points": 41039
+    },
+    "Elsevier": {
+      "files": 6305,
+      "compounds": 5659,
+      "properties": 91,
+      "data_points": 1364133
+    },
+    "ACS (American Chemical Society)": {
+      "files": 5421,
+      "compounds": 5055,
+      "properties": 84,
+      "data_points": 1285185
+    }
+  },
+  "properties_catalog": {
+    "Mass density, kg/m3": 23070,
+    "Mole fraction": 20920,
+    "Activity coefficient": 9696,
+    "Viscosity, Pa*s": 8475,
+    "Vapor or sublimation pressure, kPa": 8067,
+    "Mass fraction": 7072,
+    "Refractive index (Na D-line)": 6772,
+    "Speed of sound, m/s": 5781,
+    "Molar heat capacity at constant pressure, J/K/mol": 3113,
+    "Molar enthalpy of transition or fusion, kJ/mol": 2891,
+    "Solid-liquid equilibrium temperature, K": 2786,
+    "Normal melting temperature, K": 2756,
+    "Surface tension liquid-gas, N/m": 2525,
+    "Boiling temperature at pressure P, K": 2438,
+    "Molar enthalpy of solution, kJ/mol": 1970,
+    "Triple point temperature, K": 1963,
+    "Excess molar enthalpy (molar enthalpy of mixing), kJ/mol": 1703,
+    "Electrical conductivity, S/m": 1162,
+    "Molality, mol/kg": 974,
+    "Molar enthalpy of vaporization or sublimation, kJ/mol": 903,
+    "Liquid-liquid equilibrium temperature, K": 896,
+    "Molar enthalpy, kJ/mol": 760,
+    "Amount concentration (molarity), mol/dm3": 755,
+    "Critical temperature, K": 694,
+    "Critical pressure, kPa": 606,
+    "Normal boiling temperature, K": 590,
+    "Henry's Law constant (mole fraction scale), kPa": 549,
+    "Excess molar volume, m3/mol": 546,
+    "Binary diffusion coefficient, m2/s": 540,
+    "Molar entropy, J/K/mol": 521,
+    "Eutectic temperature, K": 518,
+    "(Relative) activity": 496,
+    "Thermal conductivity, W/m/K": 484,
+    "Mass ratio of solute to solvent": 413,
+    "Molar conductivity, S*m2/mol": 310,
+    "Osmotic coefficient": 299,
+    "Refractive index (other wavelength)": 287,
+    "Kinematic viscosity, m2/s": 283,
+    "Molar volume, m3/mol": 282,
+    "Relative permittivity at various frequencies": 280,
+    "Molar heat capacity at saturation pressure, J/K/mol": 271,
+    "Relative permittivity at zero frequency": 264,
+    "Azeotropic composition: mole fraction": 247,
+    "Molar enthalpy of dilution, kJ/mol": 246,
+    "Eutectic composition: mole fraction": 228,
+    "Interfacial tension, N/m": 210,
+    "Molar enthalpy function {Hm(T)-Hm(0)}/T, J/K/mol": 210,
+    "Mass concentration, kg/m3": 204,
+    "Thermal diffusivity, m2/s": 138,
+    "Critical density, kg/m3": 107,
+    "Henry's Law constant (molality scale), kPa*kg/mol": 95,
+    "Mean ionic activity coefficient": 94,
+    "Upper consolute temperature, K": 89,
+    "Azeotropic temperature, K": 85,
+    "Isobaric coefficient of expansion, 1/K": 82,
+    "Apparent molar volume, m3/mol": 77,
+    "Azeotropic pressure, kPa": 73,
+    "Heat capacity at constant pressure per volume, J/K/m3": 71,
+    "Apparent molar heat capacity, J/K/mol": 70,
+    "Amount density, mol/m3": 62,
+    "Henry's Law constant (amount concentration scale), kPa*dm3/mol": 55,
+    "Quadruple (quintuple) point temperature, K": 55,
+    "Tracer diffusion coefficient, m2/s": 54,
+    "Molar heat capacity at constant volume, J/K/mol": 53,
+    "Fugacity coefficient": 49,
+    "Specific volume, m3/kg": 48,
+    "Amount ratio of solute to solvent": 42,
+    "Partial molar enthalpy, kJ/mol": 41,
+    "Upper consolute composition: mole fraction": 41,
+    "Eutectic composition: mass fraction": 38,
+    "Partial pressure, kPa": 35,
+    "Specific heat capacity at constant pressure, J/K/kg": 34,
+    "Monotectic temperature, K": 29,
+    "Self diffusion coefficient, m2/s": 28,
+    "Partial molar volume, m3/mol": 25,
+    "Excess molar heat capacity, J/K/mol": 23,
+    "Molar enthalpy of mixing with solvent, kJ/mol": 23,
+    "Ostwald coefficient": 14,
+    "Critical molar volume, m3/mol": 14,
+    "Apparent molar enthalpy, kJ/mol": 12,
+    "Isothermal compressibility, 1/kPa": 11,
+    "Lower consolute temperature, K": 11,
+    "Peritectic temperature, K": 8,
+    "2nd virial coefficient, m3/mol": 7,
+    "3rd virial coefficient, m6/mol2": 5,
+    "Excess molar Gibbs energy, kJ/mol": 5,
+    "Compressibility factor": 4,
+    "Lower consolute composition: mole fraction": 4,
+    "Thermal pressure coefficient, kPa/K": 3,
+    "Joule-Thomson coefficient, K/kPa": 3,
+    "Upper consolute pressure, kPa": 3,
+    "Volume fraction": 3,
+    "Mole fraction in LLG critical state": 2,
+    "Ratio of amount of solute to mass of solution, mol/kg": 2,
+    "Monotectic composition: mole fraction": 2,
+    "Lower consolute pressure, kPa": 2,
+    "Lower consolute composition: mass fraction": 1
+  },
+  "dwsim_mapping_stats": {
+    "Density": 23070,
+    "MoleFraction": 20920,
+    "ActivityCoeff": 9696,
+    "Viscosity": 8475,
+    "VaporPressure": 8067,
+    "MassFraction": 7072,
+    "RefractiveIndex": 6772,
+    "SpeedOfSound": 5781,
+    "HeatCapacityCp": 3113,
+    "EnthalpyFusion": 2891,
+    "MeltingTemperature": 2786,
+    "NormalMeltingPoint": 2756,
+    "SurfaceTension": 2525,
+    "BoilingTemperature": 2438,
+    "EnthalpySolution": 1970,
+    "TriplePointTemperature": 1963,
+    "ExcessEnthalpy": 1703,
+    "ElectricalConductivity": 1162,
+    "Molality": 974,
+    "EnthalpyVaporization": 903,
+    "LiquidLiquidTemp": 896,
+    "MolarEnthalpy": 760,
+    "Molarity": 755,
+    "CriticalTemperature": 694,
+    "CriticalPressure": 606,
+    "NormalBoilingPoint": 590,
+    "HenryConstant": 549,
+    "BinaryDiffusion": 540,
+    "MolarEntropy": 521,
+    "ThermalConductivity": 484,
+    "OsmoticCoeff": 299,
+    "KinematicViscosity": 283,
+    "MolarVolume": 282,
+    "DielectricConstant": 264,
+    "ThermalDiffusivity": 138,
+    "CriticalDensity": 107,
+    "ThermalExpansion": 82,
+    "MolarDensity": 62,
+    "TracerDiffusion": 54,
+    "HeatCapacityCv": 53,
+    "FugacityCoeff": 49,
+    "SpecificVolume": 48,
+    "SpecificHeatCp": 34,
+    "DiffusionCoeff": 28,
+    "CriticalVolume": 14,
+    "IsothermalCompressibility": 11
+  },
+  "property_mapping_reference": {
+    "Mass density, kg/m3": {
+      "dwsim_name": "Density",
+      "unit": "kg/m³",
+      "symbol": "ρ",
+      "category": "Volumetric"
+    },
+    "Mass density": {
+      "dwsim_name": "Density",
+      "unit": "kg/m³",
+      "symbol": "ρ",
+      "category": "Volumetric"
+    },
+    "Amount density, mol/m3": {
+      "dwsim_name": "MolarDensity",
+      "unit": "mol/m³",
+      "symbol": "c",
+      "category": "Volumetric"
+    },
+    "Molar volume, m3/mol": {
+      "dwsim_name": "MolarVolume",
+      "unit": "m³/mol",
+      "symbol": "Vm",
+      "category": "Volumetric"
+    },
+    "Specific volume, m3/kg": {
+      "dwsim_name": "SpecificVolume",
+      "unit": "m³/kg",
+      "symbol": "v",
+      "category": "Volumetric"
+    },
+    "Molar heat capacity at constant pressure, J/K/mol": {
+      "dwsim_name": "HeatCapacityCp",
+      "unit": "J/(mol·K)",
+      "symbol": "Cp",
+      "category": "Thermal"
+    },
+    "Specific heat capacity at constant pressure, J/K/kg": {
+      "dwsim_name": "SpecificHeatCp",
+      "unit": "J/(kg·K)",
+      "symbol": "cp",
+      "category": "Thermal"
+    },
+    "Molar heat capacity at constant volume, J/K/mol": {
+      "dwsim_name": "HeatCapacityCv",
+      "unit": "J/(mol·K)",
+      "symbol": "Cv",
+      "category": "Thermal"
+    },
+    "Thermal conductivity, W/m/K": {
+      "dwsim_name": "ThermalConductivity",
+      "unit": "W/(m·K)",
+      "symbol": "λ",
+      "category": "Thermal"
+    },
+    "Thermal diffusivity, m2/s": {
+      "dwsim_name": "ThermalDiffusivity",
+      "unit": "m²/s",
+      "symbol": "α",
+      "category": "Thermal"
+    },
+    "Viscosity, Pa*s": {
+      "dwsim_name": "Viscosity",
+      "unit": "Pa·s",
+      "symbol": "η",
+      "category": "Transport"
+    },
+    "Kinematic viscosity, m2/s": {
+      "dwsim_name": "KinematicViscosity",
+      "unit": "m²/s",
+      "symbol": "ν",
+      "category": "Transport"
+    },
+    "Self diffusion coefficient, m2/s": {
+      "dwsim_name": "DiffusionCoeff",
+      "unit": "m²/s",
+      "symbol": "D",
+      "category": "Transport"
+    },
+    "Binary diffusion coefficient, m2/s": {
+      "dwsim_name": "BinaryDiffusion",
+      "unit": "m²/s",
+      "symbol": "D12",
+      "category": "Transport"
+    },
+    "Tracer diffusion coefficient, m2/s": {
+      "dwsim_name": "TracerDiffusion",
+      "unit": "m²/s",
+      "symbol": "D*",
+      "category": "Transport"
+    },
+    "Electrical conductivity, S/m": {
+      "dwsim_name": "ElectricalConductivity",
+      "unit": "S/m",
+      "symbol": "κ",
+      "category": "Transport"
+    },
+    "Critical temperature, K": {
+      "dwsim_name": "CriticalTemperature",
+      "unit": "K",
+      "symbol": "Tc",
+      "category": "Critical"
+    },
+    "Critical pressure, kPa": {
+      "dwsim_name": "CriticalPressure",
+      "unit": "kPa",
+      "symbol": "Pc",
+      "category": "Critical"
+    },
+    "Critical density, kg/m3": {
+      "dwsim_name": "CriticalDensity",
+      "unit": "kg/m³",
+      "symbol": "ρc",
+      "category": "Critical"
+    },
+    "Critical molar volume, m3/mol": {
+      "dwsim_name": "CriticalVolume",
+      "unit": "m³/mol",
+      "symbol": "Vc",
+      "category": "Critical"
+    },
+    "Normal boiling temperature, K": {
+      "dwsim_name": "NormalBoilingPoint",
+      "unit": "K",
+      "symbol": "Tb",
+      "category": "PhaseChange"
+    },
+    "Normal melting temperature, K": {
+      "dwsim_name": "NormalMeltingPoint",
+      "unit": "K",
+      "symbol": "Tm",
+      "category": "PhaseChange"
+    },
+    "Triple point temperature, K": {
+      "dwsim_name": "TriplePointTemperature",
+      "unit": "K",
+      "symbol": "Ttp",
+      "category": "PhaseChange"
+    },
+    "Boiling temperature at pressure P, K": {
+      "dwsim_name": "BoilingTemperature",
+      "unit": "K",
+      "symbol": "Tb(P)",
+      "category": "PhaseChange"
+    },
+    "Solid-liquid equilibrium temperature, K": {
+      "dwsim_name": "MeltingTemperature",
+      "unit": "K",
+      "symbol": "Tsl",
+      "category": "PhaseChange"
+    },
+    "Liquid-liquid equilibrium temperature, K": {
+      "dwsim_name": "LiquidLiquidTemp",
+      "unit": "K",
+      "symbol": "Tll",
+      "category": "PhaseChange"
+    },
+    "Molar enthalpy of vaporization or sublimation, kJ/mol": {
+      "dwsim_name": "EnthalpyVaporization",
+      "unit": "kJ/mol",
+      "symbol": "ΔHvap",
+      "category": "PhaseChange"
+    },
+    "Molar enthalpy of transition or fusion, kJ/mol": {
+      "dwsim_name": "EnthalpyFusion",
+      "unit": "kJ/mol",
+      "symbol": "ΔHfus",
+      "category": "PhaseChange"
+    },
+    "Molar enthalpy of solution, kJ/mol": {
+      "dwsim_name": "EnthalpySolution",
+      "unit": "kJ/mol",
+      "symbol": "ΔHsol",
+      "category": "PhaseChange"
+    },
+    "Vapor or sublimation pressure, kPa": {
+      "dwsim_name": "VaporPressure",
+      "unit": "kPa",
+      "symbol": "Pv",
+      "category": "Equilibrium"
+    },
+    "Activity coefficient": {
+      "dwsim_name": "ActivityCoeff",
+      "unit": "-",
+      "symbol": "γ",
+      "category": "Equilibrium"
+    },
+    "Fugacity coefficient": {
+      "dwsim_name": "FugacityCoeff",
+      "unit": "-",
+      "symbol": "φ",
+      "category": "Equilibrium"
+    },
+    "Henry's Law constant (mole fraction scale), kPa": {
+      "dwsim_name": "HenryConstant",
+      "unit": "kPa",
+      "symbol": "H",
+      "category": "Equilibrium"
+    },
+    "Osmotic coefficient": {
+      "dwsim_name": "OsmoticCoeff",
+      "unit": "-",
+      "symbol": "Φ",
+      "category": "Equilibrium"
+    },
+    "Surface tension liquid-gas, N/m": {
+      "dwsim_name": "SurfaceTension",
+      "unit": "N/m",
+      "symbol": "σ",
+      "category": "Surface"
+    },
+    "Molar enthalpy, kJ/mol": {
+      "dwsim_name": "MolarEnthalpy",
+      "unit": "kJ/mol",
+      "symbol": "H",
+      "category": "Thermodynamic"
+    },
+    "Excess molar enthalpy (molar enthalpy of mixing), kJ/mol": {
+      "dwsim_name": "ExcessEnthalpy",
+      "unit": "kJ/mol",
+      "symbol": "HE",
+      "category": "Excess"
+    },
+    "Molar entropy, J/K/mol": {
+      "dwsim_name": "MolarEntropy",
+      "unit": "J/(mol·K)",
+      "symbol": "S",
+      "category": "Thermodynamic"
+    },
+    "Relative permittivity at zero frequency": {
+      "dwsim_name": "DielectricConstant",
+      "unit": "-",
+      "symbol": "εr",
+      "category": "Electrical"
+    },
+    "Refractive index (Na D-line)": {
+      "dwsim_name": "RefractiveIndex",
+      "unit": "-",
+      "symbol": "n",
+      "category": "Optical"
+    },
+    "Compression factor": {
+      "dwsim_name": "CompressibilityFactor",
+      "unit": "-",
+      "symbol": "Z",
+      "category": "Volumetric"
+    },
+    "Isothermal compressibility, 1/kPa": {
+      "dwsim_name": "IsothermalCompressibility",
+      "unit": "1/kPa",
+      "symbol": "κT",
+      "category": "Volumetric"
+    },
+    "Isentropic compressibility, 1/kPa": {
+      "dwsim_name": "IsentropicCompressibility",
+      "unit": "1/kPa",
+      "symbol": "κS",
+      "category": "Volumetric"
+    },
+    "Isobaric coefficient of expansion, 1/K": {
+      "dwsim_name": "ThermalExpansion",
+      "unit": "1/K",
+      "symbol": "αp",
+      "category": "Volumetric"
+    },
+    "Speed of sound, m/s": {
+      "dwsim_name": "SpeedOfSound",
+      "unit": "m/s",
+      "symbol": "w",
+      "category": "Acoustic"
+    },
+    "Mole fraction": {
+      "dwsim_name": "MoleFraction",
+      "unit": "-",
+      "symbol": "x",
+      "category": "Composition"
+    },
+    "Mass fraction": {
+      "dwsim_name": "MassFraction",
+      "unit": "-",
+      "symbol": "w",
+      "category": "Composition"
+    },
+    "Molality, mol/kg": {
+      "dwsim_name": "Molality",
+      "unit": "mol/kg",
+      "symbol": "m",
+      "category": "Composition"
+    },
+    "Amount concentration (molarity), mol/dm3": {
+      "dwsim_name": "Molarity",
+      "unit": "mol/L",
+      "symbol": "c",
+      "category": "Composition"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "project": "Grandes Hitos de la Ciencia",
+    "author": "Roberto Andres Flores Nunez",
+    "email": "roberto.flores.n1987@gmail.com",
+    "generated": "2025-12-07T00:32:34.813870"
+  },
+  "results": {
+    "datasets_total": 689,
+    "thermoml_files": 23846,
+    "thermoml_compounds": 8539,
+    "dwsim_versions": 3,
+    "materials_project": 154879,
+    "oqmd": 7000,
+    "total_entities": 164502
+  },
+  "status": "OK"
+}
